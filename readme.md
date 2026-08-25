@@ -1,3 +1,5 @@
+
+
 # Antigravity Context Menu Integration
 This repository contains a batch script to manually add Google Antigravity to your Windows right-click context menu. This allows you to right-click any file, folder, or directory background and instantly open it in the Antigravity AI IDE.
 ## 🚀 Installation Instructions
@@ -6,7 +8,7 @@ Follow these steps to add the "Open with Antigravity" option:
   1. Create a new file on your desktop named AddAntigravity.bat.
   2. Open it with Notepad and paste the script provided in this repository (ensure the path matches your installation).
 ### 2. Verify the Path:
-  1. The script is currently configured for the %USERNAME% Dynamically get your Username.
+  1. The script dynamically gets your username using %USERNAME%.
   2. set "EXE_PATH=C:\Users\%USERNAME%\AppData\Local\Programs\Antigravity\Antigravity.exe"
 ### 3. Run as Administrator:
   1. Right-click AddAntigravity.bat.
